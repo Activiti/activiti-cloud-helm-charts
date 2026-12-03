@@ -226220,6 +226220,17 @@ entries:
     - common-8.0.0-mock.tgz
     version: 8.0.0-mock
   - apiVersion: v1
+    created: "2026-12-03T15:14:46.087173477Z"
+    description: A Helm chart for Activiti Cloud Common Templates
+    digest: ed82a117351cd9a41e193a2ee644c03c8f2144d5abaaaac2669b669146fbba4a
+    icon: https://raw.githubusercontent.com/Activiti/activiti.github.io/master/mstile-150x150.png
+    name: common
+    sources:
+    - https://github.com/Activiti/activiti-cloud-common-chart
+    urls:
+    - https://activiti.github.io/activiti-cloud-helm-charts/common-7.21.0-rc.884.tgz
+    version: 7.21.0-rc.884
+  - apiVersion: v1
     created: "2026-12-03T15:00:08.924851344Z"
     description: A Helm chart for Activiti Cloud Common Templates
     digest: d417112ffefbcfaf608456d65313d608f2fc38e68bda4afdfc3244fdd2463032
@@ -259692,4 +259703,4 @@ entries:
     urls:
     - runtime-bundle-7.1.0-A1.tgz
     version: 7.1.0-A1
-generated: "2026-12-03T15:01:31.596794699Z"
+generated: "2026-12-03T15:14:46.08563398Z"
